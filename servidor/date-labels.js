@@ -1,0 +1,4 @@
+'use strict';
+function updateEmptyDate(input){input.classList.toggle('date-is-empty',!input.value);const wrapper=input.parentElement;if(wrapper?.classList.contains('date-input-wrap'))wrapper.classList.toggle('date-is-empty',!input.value)}
+function decorateDates(){document.querySelectorAll('input[type=date]').forEach(input=>{if(!input.parentElement.classList.contains('date-input-wrap')){const wrap=document.createElement('span');wrap.className='date-input-wrap';input.before(wrap);wrap.append(input);const label=document.createElement('span');label.className='empty-date-label';label.textContent='Vazio';label.setAttribute('aria-hidden','true');wrap.append(label);input.addEventListener('input',()=>updateEmptyDate(input));input.addEventListener('change',()=>updateEmptyDate(input))}updateEmptyDate(input)})}
+new MutationObserver(records=>{if(records.some(r=>r.addedNodes.length))decorateDates()}).observe(document.body,{childList:true,subtree:true});decorateDates();

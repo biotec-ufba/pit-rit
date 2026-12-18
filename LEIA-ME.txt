@@ -1,0 +1,9 @@
+PIT/RIT — backup JSON — 09/12/2026
+
+Extraia o ZIP. Abra e-PIT-RIT.html para uso local. A pasta servidor contém index.html e os arquivos separados para hospedagem.
+
+Backup: Importar JSON, Baixar JSON e Salvar em JSON. Nome: SIAPE_DDMMAAAA_HHMMSS.json (horário de Brasília). Backups XML antigos continuam aceitos na importação. Os dados permanecem no navegador; backups pessoais não estão incluídos neste pacote. Envie PDF e JSON para depbiotec@ufba.br após revisão e conclusão.
+
+O cadastro de docentes está no código: use acesso restrito na hospedagem.
+
+Correção de 18/12/2026: PIT e RIT usam o ano selecionado na entrada, inclusive nos semestres e cálculos por ano. Registros anteriores mantêm os dados informados; confira os semestres ao recuperar um backup antigo.
