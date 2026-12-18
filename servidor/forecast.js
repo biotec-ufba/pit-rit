@@ -1,7 +1,7 @@
 'use strict';
 const forecast=(()=>{
 let data={licenses:[],leaves:[]};let weeklyTotal=0;
-const fmt=n=>Number(n).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:2})+' h';
+const fmt=n=>Number(n).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+' h';
 function touch(){markDirty();$('forecast-save-status').textContent='Alterações ainda não salvas';$('leaves-save-status').textContent='Alterações ainda não salvas';summary()}
 function field(box,label,input){const wrap=document.createElement('label');wrap.textContent=label+' ';const mark=document.createElement('span');mark.className='required-mark';mark.textContent='*';wrap.append(mark,input);box.append(wrap)}
 const leaveTypes=['AFASTAMENTO PARA DOUTORADO NO EXTERIOR','AFASTAMENTO PARA DOUTORADO NO PAÍS','AFASTAMENTO PARA MESTRADO NO PAÍS','AFASTAMENTO PARA MESTRADO NO EXTERIOR','AFAST. PARA PRESTAR COLABORAÇÃO - MAGISTÉRIO SUPERIOR (ART. 30, LEI N. 12.772/2012)','LICENÇA PARA CAPACITAÇÃO','AFAST. ESTUDO/MISSÃO NO EXTERIOR','AFAST. ESTUDO/MISSÃO NO PAÍS','AFAST. CONGRESSO, CONFERÊNCIA E TREINAMENTO NO EXTERIOR','AFAST. CONGRESSO, CONFERÊNCIA E TREINAMENTO NO BRASIL','AFAST. VIAGEM A SERVIÇO NO EXTERIOR','AFAST. VIAGEM A SERVIÇO NO PAÍS','Outra'];
